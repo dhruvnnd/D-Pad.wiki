@@ -1,13 +1,15 @@
-# Keyboard Shortcuts
+Keyboard Shortcuts
+===
 
-***
-
-## File
+File
+---
 
 * `Ctrl + W` : **Exit**
 * `Ctrl + O` : **Open**
 
-## Text Operations
+Text Operations
+---
+
 * `Ctrl + X` : **Cut**
 * `Ctrl + C` : **Copy**
 * `Ctrl + V` : **Paste**
