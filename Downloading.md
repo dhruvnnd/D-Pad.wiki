@@ -7,4 +7,4 @@ Download Instructions
 3. Tada! You can now use the Application.
 
 
-+ [Quick Download](https://github.com/iDCoded/D-Pad/releases/download/v0/D-Pad.exe)
++ [Quick Download](https://github.com/iDCoded/D-Pad/releases/download/v1.1.1/D-Pad-v1.1.1.exe)
